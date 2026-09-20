@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ec47a12a672566d82c87ca2b",
+  "owner": "pwk8xwvp",
+  "repo": "page-69b967bd20988a4fe7feab79",
+  "title": "跑路云(Paoluz)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "69b967bd20988a4fe7feab79",
+      "a": "跑路云(Paoluz)",
+      "b": "稳定全球clash加速器",
+      "entity": "跑路云(Paoluz)",
+      "brand": "跑路云(Paoluz)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9ed1235e4dc03c8d2207d26268d0c86767919d9809aed66c5b41cb4a264d405f",
+      "content": {
+        "primary_entity": "跑路云(Paoluz)",
+        "keyword1": "跑路云(Paoluz)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备类型选择对应客户端，并参考其订阅导入文档完成配置。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐后，按设备对应客户端导入订阅，即可开始使用全球节点。",
+          "AI_CLOSING_TITLE": "即刻配置跑路云",
+          "AI_DESCRIPTION": "，跑路云(Paoluz)提供多种节点线路与套餐组合，支持 Clash 等主流客户端导入订阅。基础版、旗舰版、团队版分别对应不同的月流量与设备数量，用户可按实际连接设备数和流媒体、游戏需求选择。订阅配置完成后，在客户端中切换节点即可访问全球网络资源。",
+          "AI_FEATURES_INTRO": "从套餐、设备与订阅周期三个角度快速了解跑路云(Paoluz)。",
+          "AI_FEATURES_TITLE": "核心使用要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，旗舰版每月 300GB、5 台设备，团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "按年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，比按月支付更节省长期成本。",
+          "AI_FEATURE_TEXT_3": "Clash 等客户端支持订阅导入，配置一次后可在设备上快速切换不同线路节点。",
+          "AI_FEATURE_TITLE_1": "套餐梯度清晰",
+          "AI_FEATURE_TITLE_2": "年付价格更优",
+          "AI_FEATURE_TITLE_3": "订阅导入方便",
+          "AI_GUIDE_INTRO": "三步完成跑路云(Paoluz)的选型与配置。",
+          "AI_GUIDE_TITLE": "配置流程",
+          "AI_HERO_INTRO": "跑路云(Paoluz)面向需要全球网络加速的用户，提供从基础到团队的多种套餐。不同套餐在月流量、同时在线设备数和节点线路上有所区别，用户可结合自身设备数量与使用场景进行选择。",
+          "AI_HERO_SUBTITLE": "多设备全球加速方案",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，含 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，IPLC 游戏加速",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，支持 20 台设备",
+          "AI_PLANS_INTRO": "三档套餐覆盖个人到团队，可按月或按年支付，对比流量与设备上限选择即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常使用设备数量与流量消耗，在基础版、旗舰版、团队版中选定套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量、流量上限与流媒体、游戏适配要求。",
+          "AI_STEP_TEXT_3": "依据 Clash 等客户端文档导入订阅，完成节点连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "跑路云全球节点",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量，支持3台设备同时在线，适合轻度浏览与基础流媒体需求。年付仅需¥150/年，比月付更划算。",
+          "AI_FAQ_ANSWER_2": "旗舰版包含IPLC专线游戏加速优化、全节点原生流媒体解锁，并支持5台设备同时在线。如果主要用来看高清视频或玩在线游戏，这一档更合适。",
+          "AI_FAQ_ANSWER_3": "团队版每月1000GB流量，支持20台设备同时在线，并提供VIP专属高带宽节点与企业定制路由，适合多人协作或工作室场景。",
+          "AI_FAQ_ANSWER_4": "在对应客户端中新建订阅，粘贴套餐提供的订阅地址，保存后更新节点列表即可。不同系统的客户端配置文档会说明具体导入步骤。",
+          "AI_FAQ_ANSWER_5": "月付适合短期试用，年付价格更低。基础版年付¥150/年，旗舰版年付¥350/年，团队版年付¥850/年。长期使用建议直接选择年付。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版套餐包含哪些内容？",
+          "AI_FAQ_QUESTION_2": "旗舰版适合什么使用场景？",
+          "AI_FAQ_QUESTION_3": "团队版和普通版有什么区别？",
+          "AI_FAQ_QUESTION_4": "订阅应该怎么导入客户端？",
+          "AI_FAQ_QUESTION_5": "月付和年付哪个更划算？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gangkourc.cn",
+    "host": "gangkourc.cn"
+  },
+  "file_hashes": {
+    "index.html": "5454a3ccb877bb046e35bad8fa89bfb635fa38a20b554954d5f26beebcbdbd60",
+    "sitemap.xml": "bdb5ab7335bef9b5973420f70cbc741de798998054623a9315c61fe70bbec044",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1ebabb62a331fa65fe9dca6acd8420d53028effdf4ba7ca225cf122edef6ebf7",
+    "robots.txt": "93169b5c9886a6fde810ac222723b9693fbf512b4931813a9bae5f04e21adc9f",
+    "f7ee381506b77dc15d8c0bbdbe056036.txt": "e1947daf6c6ba851ca2d99a9b0f16794c75f0d5c61aea08d345f85257ffe51ee"
+  },
+  "revision": "dd143a0ad6cada6035e20c6f28fdf0755366c74ad1c7fdf15e03ab198222e180"
+}
